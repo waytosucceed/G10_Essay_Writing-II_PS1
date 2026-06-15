@@ -1,0 +1,86 @@
+{
+  "heading": "G10Essay Writing Part II (MCQ)",
+  "topics": [
+    {
+      "heading": "Essay Writing Part II(MCQ)",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following sentence using the correct option:",
+      "<br><i><b>After weeks of icy winds and pale skies, the village seemed trapped in a __________ silence that discouraged even the most cheerful travellers.</b></i>"
+    ],
+    "options": [
+      { "text": "conspectus" },
+      { "text": "reposed" },
+      { "text": "brumal" },
+      { "text": "bring to book" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the idiom <b>“bring to book”</b>?"
+    ],
+    "options": [
+      { "text": "To organise financial records carefully." },
+      { "text": "To hold someone accountable for wrongdoing." },
+      { "text": "To hide evidence of dishonest actions." },
+      { "text": "To summarise information briefly." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the following sentence using the correct option:",
+      "<br><i><b>Before beginning the research project, the professor provided a detailed __________ of the major theories students would need to understand.</b></i>"
+    ],
+    "options": [
+      { "text": "conspectus" },
+      { "text": "brumal" },
+      { "text": "cook the books" },
+      { "text": "reposed" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Complete the following sentence using the correct option:",
+      "<br><i><b>The investigation revealed that several executives had attempted to __________ in order to hide the company’s enormous financial losses.</b></i>"
+    ],
+    "options": [
+      { "text": "repose" },
+      { "text": "bring to book" },
+      { "text": "cook the books" },
+      { "text": "conspectus" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What is the meaning of the word <b>“reposed”</b> in the following sentence?<br><i><b>“After the exhausting journey through the mountains, the travellers reposed beneath the cedar trees until sunset.”</b></i>"
+    ],
+    "options": [
+      { "text": "Argued fiercely" },
+      { "text": "Rested peacefully" },
+      { "text": "Travelled quickly" },
+      { "text": "Worked continuously" }
+    ],
+    "answer": 1
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
